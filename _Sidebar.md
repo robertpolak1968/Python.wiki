@@ -2,7 +2,7 @@
 <summary>Python Data Analytics</summary>
 
   * [Home](Home)
-  * [Course](Details)
-  * [Course](Links)
+  * [Course Details](Course-Details)
+  * [Course Links](Course-Links)
 
  </details>

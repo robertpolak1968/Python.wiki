@@ -1,5 +1,5 @@
  <details>
-<summary>Programming for Data Analytics</summary>
+<summary>Python Data Analytics</summary>
 
   * [Home](Home)
   * [Course](Details)

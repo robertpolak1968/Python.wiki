@@ -1,1 +1,3 @@
-Welcome to the Python wiki!
+Programming for Data Analytics (SOFT8032) CRN 26756.txt
+Class: CO.EVSD3 - BSc. in Software Development Year 3 (Evening)
+Weeks: 2-15 ( 09/09/19-15/12/19)

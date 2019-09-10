@@ -12,3 +12,5 @@
  http://matplotlib.org/
 * Online Python Interpreter
 https://repl.it/repls/QuickSomberDrawing
+* Documentation Python introduction
+https://docs.python.org/2/tutorial/introduction.html

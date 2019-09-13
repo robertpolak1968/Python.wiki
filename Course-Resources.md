@@ -14,3 +14,23 @@ http://code.activestate.com/recipes/
 
 #### Github
 * https://github.com/robertpolak1968/Python
+
+#### anaconda.com spyder IDE (Use for CIT course)
+* https://docs.anaconda.com/anaconda/user-guide/getting-started/
+* http://localhost:8888/tree
+
+#### Github ipython
+* https://github.com/ipython/ipython-in-depth
+
+#### coursesity courses
+* https://coursesity.com/feed
+
+#### jupyter
+* https://jupyter.org/try
+
+#### Jupyter Online
+* https://hub.gke.mybinder.org/user/jupyterlab-jupyterlab-demo-b9gjaq8j/lab
+
+#### Spyder
+* https://www.spyder-ide.org/
+

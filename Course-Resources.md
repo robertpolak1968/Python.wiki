@@ -12,7 +12,7 @@ http://code.activestate.com/recipes/
 #### Install Python 3.7.4
 * https://www.python.org/downloads/
 
-#### Github
+#### Github Robert Python Project for Visual Studio Code
 * https://github.com/robertpolak1968/Python
 
 #### anaconda.com spyder IDE (Use for CIT course)
@@ -34,3 +34,5 @@ http://code.activestate.com/recipes/
 #### Spyder
 * https://www.spyder-ide.org/
 
+#### Online Python Interpreter (Robert)
+* https://repl.it/repls/QuickSomberDrawing

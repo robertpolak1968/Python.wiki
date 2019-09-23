@@ -31,5 +31,5 @@ http://www.numpy.org/
 http://continuum.io/downloads
 
 
-#### Python Couses
+#### Python Courses
 * https://www.zdnet.com/article/microsoft-we-want-you-to-learn-python-programming-language-for-free/

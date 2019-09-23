@@ -29,3 +29,7 @@ http://www.scipy.org/
 http://www.numpy.org/
 * Continuum Analytics (Download Anaconda)
 http://continuum.io/downloads
+
+
+#### Python Couses
+* https://www.zdnet.com/article/microsoft-we-want-you-to-learn-python-programming-language-for-free/

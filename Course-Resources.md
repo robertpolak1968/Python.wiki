@@ -36,3 +36,6 @@ http://code.activestate.com/recipes/
 
 #### Online Python Interpreter (Robert)
 * https://repl.it/repls/QuickSomberDrawing
+
+#### LearnPython.org interactive Python tutorial.
+* https://www.learnpython.org/en/Dictionaries

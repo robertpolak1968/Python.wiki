@@ -6,7 +6,7 @@
   * [Course Links](Course-Links)
   * [Course Resources](Course-Resources)
   * [Python Online Editor](Python-Online-Editor)
-  * [NumPy documentation](NumPy documentation)
+  * [NumPy Documentation](NumPy-Documentation)
 
 
  </details>

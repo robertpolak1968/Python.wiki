@@ -7,6 +7,7 @@
   * [Course Resources](Course-Resources)
   * [Python Online Editor](Python-Online-Editor)
   * [NumPy Documentation](NumPy-Documentation)
+  * [Pip Install](Pip-Install)
 
 
  </details>

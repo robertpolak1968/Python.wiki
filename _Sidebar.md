@@ -9,6 +9,6 @@
   * [NumPy Documentation](NumPy-Documentation)
   * [Pip Install](Pip-Install)
   * [Python Libraries Data Science](Python-Libraries-Data-Science)
-
+  * [Django](Django)
 
  </details>
